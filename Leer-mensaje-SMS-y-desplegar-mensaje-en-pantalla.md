@@ -1,0 +1,1 @@
+### La finalidad de esta clase es poder recibir un mensaje SMS a través del modulo sim 800l
